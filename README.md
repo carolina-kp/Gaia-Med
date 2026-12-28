@@ -161,7 +161,7 @@ The backend uses no environment variables. All configuration is in `backend/conf
 
 5. **Model**: `RandomForestClassifier` with 300 trees, balanced class weights, trained on all months except the last 3 (held out for evaluation).
 
-6. **Metrics**: ~84% accuracy, 0.89 ROC-AUC on the held-out test set.
+6. **Metrics**: 92.9% accuracy, 0.911 ROC-AUC on the held-out test set.
 
 7. **Risk levels**: Predicted probability is mapped to Low (<35%), Moderate (35–65%), High (>65%).
 
