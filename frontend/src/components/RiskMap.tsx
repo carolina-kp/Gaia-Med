@@ -299,15 +299,12 @@ export default function RiskMap() {
           attributionControl
           scrollWheelZoom
         >
+          {/* CARTO basemaps now need an API key. OpenStreetMap's do not; .basemap-dark darkens them. */}
           <TileLayer
-            url="https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png"
-            attribution='&copy; OpenStreetMap &copy; CARTO · Municipalities © IECA / opendatasoft'
-            subdomains="abcd"
-          />
-          <TileLayer
-            url="https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png"
-            subdomains="abcd"
-            opacity={0.7}
+            className="basemap-dark"
+            url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+            maxZoom={19}
+            attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Municipalities © IECA / opendatasoft'
           />
           {geo && (
             <GeoJSON

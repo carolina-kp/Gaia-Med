@@ -116,6 +116,7 @@
 }
 
 /* Leaflet overrides for dark theme */
+.basemap-dark { filter: invert(1) hue-rotate(180deg) grayscale(0.7) brightness(0.75); }
 .leaflet-container {
   background: hsl(var(--background)) !important;
   font-family: inherit;
